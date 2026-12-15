@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>सृजन | Srijan — Lifestyle, Culture &amp; Stories Magazine</title>
+  <meta name="description" content="सृजन (Srijan) — Editorial lifestyle, entertainment, short stories, health, relationships, recipes, beauty, and podcasts magazine." />
+
+  <!-- Google Fonts: Editorial Serif, Clean Sans & Crisp Devanagari -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+Devanagari:wght@600;700;800&family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Reading Progress Bar -->
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+  <!-- Top Utility Bar -->
+  <div class="top-utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span class="edition-badge">Winter Festive Issue • Dec 2026</span>
+        <span class="utility-divider" aria-hidden="true">|</span>
+        <span class="utility-tagline">Celebrating Modern Indian Womanhood</span>
+      </div>
+      <div class="utility-right">
+        <button class="utility-btn" id="openSearchBtn" aria-label="Search magazine">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <span>Search</span>
+        </button>
+        <a href="#newsletter" class="utility-subscribe">Subscribe</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Navbar (Matches Reference Design) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <!-- Brand Logo: सृजन -->
+      <a href="#top" class="brand-logo" aria-label="सृजन Home">
+        <span class="logo-saheli">सृजन</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item has-dropdown">
+            <a href="#entertainment" class="nav-link">
+              Entertainment
+              <svg class="chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </a>
+            <div class="dropdown-menu">
+              <a href="#entertainment">Bollywood Buzz</a>
+              <a href="#entertainment">OTT &amp; Web Series</a>
+              <a href="#entertainment">Celebrity Interviews</a>
+              <a href="#entertainment">Music &amp; Theatre</a>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <a href="#short-stories" class="nav-link">Short Stories</a>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <a href="#health-fitness" class="nav-link">
+              Health &amp; Fitness
+              <svg class="chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </a>
+            <div class="dropdown-menu">
+              <a href="#health-fitness">Yoga &amp; Mindfulness</a>
+              <a href="#health-fitness">Nutrition &amp; Diet</a>
+              <a href="#health-fitness">Women's Wellness</a>
+              <a href="#health-fitness">Mental Health</a>
+            </div>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <a href="#relationships" class="nav-link">
+              Relationship &amp; Romance
+              <svg class="chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </a>
+            <div class="dropdown-menu">
+              <a href="#relationships">Love &amp; Dating</a>
+              <a href="#relationships">Marriage &amp; Family</a>
+              <a href="#relationships">Ask Srijan Column</a>
+              <a href="#relationships">Modern Bonds</a>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <a href="#recipes" class="nav-link">Recipes</a>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <a href="#beauty" class="nav-link">
+              Beauty
+              <svg class="chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </a>
+            <div class="dropdown-menu">
+              <a href="#beauty">Skincare Rituals</a>
+              <a href="#beauty">Makeup &amp; Trends</a>
+              <a href="#beauty">Haircare Secrets</a>
+              <a href="#beauty">Natural Remedies</a>
+            </div>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <a href="#others" class="nav-link">
+              Others
+              <svg class="chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </a>
+            <div class="dropdown-menu">
+              <a href="#others">Fashion &amp; Style</a>
+              <a href="#others">Travel Diaries</a>
+              <a href="#others">Career &amp; Finance</a>
+              <a href="#others">Horoscope 2027</a>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <a href="#podcasts" class="nav-link">Podcasts</a>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <a href="#magazine-ebooks" class="nav-link">
+              Magazine &amp; E-Books
+              <svg class="chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </a>
+            <div class="dropdown-menu dropdown-right">
+              <a href="#magazine-ebooks">Latest Print Issue</a>
+              <a href="#magazine-ebooks">Digital E-Books</a>
+              <a href="#magazine-ebooks">Special Festive Editions</a>
+              <a href="#magazine-ebooks">Back Issue Archive</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Mobile Menu Toggle -->
+      <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <a href="#top" class="brand-logo">
+        <span class="logo-saheli">सृजन</span>
+      </a>
+      <button class="close-drawer-btn" id="closeDrawerBtn" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="#entertainment">Entertainment</a></li>
+      <li><a href="#short-stories">Short Stories</a></li>
+      <li><a href="#health-fitness">Health &amp; Fitness</a></li>
+      <li><a href="#relationships">Relationship &amp; Romance</a></li>
+      <li><a href="#recipes">Recipes</a></li>
+      <li><a href="#beauty">Beauty</a></li>
+      <li><a href="#others">Others</a></li>
+      <li><a href="#podcasts">Podcasts</a></li>
+      <li><a href="#magazine-ebooks">Magazine &amp; E-Books</a></li>
+    </ul>
+    <div class="mobile-drawer-footer">
+      <a href="#newsletter" class="btn btn-primary btn-block">Subscribe to सृजन</a>
+    </div>
+  </div>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <!-- Trending Stories Marquee Ticker -->
+  <div class="trending-ticker" aria-label="Trending Headlines">
+    <div class="ticker-label">TRENDING NOW</div>
+    <div class="ticker-track-wrap">
+      <div class="ticker-track">
+        <a href="#entertainment">✦ Inside Bollywood's Quiet Luxury Era: Artisanal Silks &amp; Slow Cinema</a>
+        <a href="#health-fitness">✦ 10-Minute Morning Pranayama Rituals for Hormonal Balance</a>
+        <a href="#short-stories">✦ New Short Story: "Letters Left on the Monsoon Train" by Ananya Verma</a>
+        <a href="#recipes">✦ Winter Saffron &amp; Rose Pistachio Kheer in 20 Minutes</a>
+        <a href="#beauty">✦ Ayurvedic Barrier Repair: Why Ghee &amp; Kumkumadi Are Back</a>
+        <a href="#podcasts">✦ New Episode: Srijan Unfiltered — Navigating Modern Friendships</a>
+        <!-- Duplicate for seamless infinite loop -->
+        <a href="#entertainment">✦ Inside Bollywood's Quiet Luxury Era: Artisanal Silks &amp; Slow Cinema</a>
+        <a href="#health-fitness">✦ 10-Minute Morning Pranayama Rituals for Hormonal Balance</a>
+        <a href="#short-stories">✦ New Short Story: "Letters Left on the Monsoon Train" by Ananya Verma</a>
+        <a href="#recipes">✦ Winter Saffron &amp; Rose Pistachio Kheer in 20 Minutes</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- 1. HERO COVER STORY SECTION -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <!-- Left Editorial Copy -->
+        <div class="hero-content reveal-up">
+          <div class="hero-eyebrow">
+            <span class="pill pill-pink">Cover Story</span>
+            <span class="issue-tag">December 2026 Edition</span>
+          </div>
+          <h1 class="hero-title">
+            Stories in Every <span class="italic-accent">Page</span>: The New Voice of Campus &amp; Culture
+          </h1>
+          <p class="hero-excerpt">
+            From thought-provoking essays and literary fiction to mindful living and creative arts—explore the ideas shaping thought, campus life, and modern culture.
+          </p>
+          <div class="hero-meta">
+            <div class="author-chip">
+              <span class="author-dot">M</span>
+              <span>By <strong>Meera Deshmukh</strong> • 7 min read</span>
+            </div>
+          </div>
+          <div class="hero-actions">
+            <button class="btn btn-primary open-article-btn" data-article="cover">
+              Read Cover Story
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+            <a href="#magazine-ebooks" class="btn btn-outline">Explore Print Issue</a>
+          </div>
+
+          <!-- Editor's Picks Strip -->
+          <div class="editors-picks">
+            <h2 class="picks-heading">Editor's Picks This Week</h2>
+            <div class="picks-list">
+              <a href="#short-stories" class="pick-item">
+                <span class="pick-num">01</span>
+                <div>
+                  <span class="pick-cat">Short Stories</span>
+                  <p>The Jasmine Courtyard &amp; Other Winter Tales</p>
+                </div>
+              </a>
+              <a href="#beauty" class="pick-item">
+                <span class="pick-num">02</span>
+                <div>
+                  <span class="pick-cat">Beauty</span>
+                  <p>Dewy Glass Skin Without the 10-Step Clutter</p>
+                </div>
+              </a>
+              <a href="#relationships" class="pick-item">
+                <span class="pick-num">03</span>
+                <div>
+                  <span class="pick-cat">Relationships</span>
+                  <p>Why "Slow Love" Is Winning Over Dating Apps</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Hero Visual Frame -->
+        <div class="hero-visual reveal-scale">
+          <div class="cover-frame">
+            <img src="assets/images/hero-cover.jpg" alt="सृजन Cover Story — Curated Hardcover Books and Literary Magazine Spread" class="hero-img" />
+            <div class="cover-overlay-badge">
+              <span class="badge-hindi">विशेष अंक</span>
+              <strong>25+ Inspiring Stories Inside</strong>
+            </div>
+          </div>
+          <div class="floating-quote-card">
+            <p>"Elegance is when the inside is as radiant as the outside."</p>
+            <span>— सृजन Editorial</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1B. FROM THE DEAN'S DESK & IMPACT STATS -->
+    <section id="deans-desk" class="deans-desk-section reveal-up">
+      <div class="container dean-card">
+        <div class="dean-message">
+          <span class="section-kicker">From the Dean's Desk</span>
+          <h2>Nurturing Curiosity, Dialogue &amp; Creative Expression</h2>
+          <p>
+            "सृजन is more than a publication—it is a living archive of our campus's sharpest ideas, heartfelt stories, and artistic spirit. Every issue is dynamically shaped by our students, faculty, and readers."
+          </p>
+          <div class="dean-signature">
+            <strong>Office of the Dean • Editorial Patron</strong>
+            <span>Winter Festive Volume IV • 2026</span>
+          </div>
+        </div>
+        <div class="dean-stats" id="deanStats">
+          <div class="stat-box">
+            <span class="stat-num" data-target="140">0</span><span class="stat-plus">+</span>
+            <p>Published Authors</p>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num" data-target="28">0</span><span class="stat-plus"></span>
+            <p>Collector Issues</p>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num" data-target="16">0</span><span class="stat-plus"></span>
+            <p>Departments Featured</p>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num" data-target="50">0</span><span class="stat-plus">k+</span>
+            <p>Monthly Readers</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. QUICK CATEGORY DISCOVERY STRIP -->
+    <section class="category-strip reveal-up">
+      <div class="container">
+        <div class="category-pills" role="tablist" aria-label="Browse Featured Categories">
+          <button class="cat-pill active" data-filter="all">All Stories</button>
+          <button class="cat-pill" data-filter="entertainment">Entertainment</button>
+          <button class="cat-pill" data-filter="health">Health &amp; Fitness</button>
+          <button class="cat-pill" data-filter="beauty">Beauty</button>
+          <button class="cat-pill" data-filter="relationships">Relationships</button>
+          <button class="cat-pill" data-filter="recipes">Recipes</button>
+        </div>
+
+        <div class="featured-filter-grid" id="featuredFilterGrid">
+          <article class="editorial-card" data-category="entertainment">
+            <div class="card-img-wrap">
+              <img src="assets/images/entertainment-feature.jpg" alt="Cinema and Red Carpet Fashion" loading="lazy" />
+              <span class="card-badge">Entertainment</span>
+            </div>
+            <div class="card-body">
+              <h3>Women Directors Sweeping 2026 Festival Cinema</h3>
+              <p>How intimate storytelling and bold regional voices took center stage this year.</p>
+              <div class="card-footer">
+                <span>5 min read</span>
+                <button class="text-link open-article-btn" data-article="cinema">Read More →</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="editorial-card" data-category="health">
+            <div class="card-img-wrap">
+              <img src="assets/images/health-yoga.jpg" alt="Morning Yoga and Wellness" loading="lazy" />
+              <span class="card-badge">Health &amp; Fitness</span>
+            </div>
+            <div class="card-body">
+              <h3>Sunlight, Breath &amp; Strength: A 15-Minute Morning Reset</h3>
+              <p>Gentle mobility flows designed for busy mornings and lasting energy.</p>
+              <div class="card-footer">
+                <span>4 min read</span>
+                <button class="text-link open-article-btn" data-article="yoga">Read More →</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="editorial-card" data-category="recipes">
+            <div class="card-img-wrap">
+              <img src="assets/images/recipe-festive.jpg" alt="Saffron Rose Dessert & Chai" loading="lazy" />
+              <span class="card-badge">Recipes</span>
+            </div>
+            <div class="card-body">
+              <h3>Saffron Rose Phirni &amp; Cardamom Masala Chai</h3>
+              <p>A comforting, low-sugar festive dessert pairing ready in under 25 minutes.</p>
+              <div class="card-footer">
+                <span>25 min prep</span>
+                <button class="text-link open-article-btn" data-article="recipe">View Recipe →</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="editorial-card" data-category="beauty">
+            <div class="card-img-wrap">
+              <img src="assets/images/hero-cover.jpg" alt="Curated Books and Editorial Magazine" loading="lazy" />
+              <span class="card-badge">Beauty</span>
+            </div>
+            <div class="card-body">
+              <h3>Winter Radiance: Rosewater, Ceramides &amp; Gold Glow</h3>
+              <p>Dermatologist-approved ways to keep your skin luminous through dry winter air.</p>
+              <div class="card-footer">
+                <span>6 min read</span>
+                <button class="text-link open-article-btn" data-article="beauty">Read More →</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="editorial-card" data-category="relationships">
+            <div class="card-img-wrap">
+              <img src="assets/images/stories-podcast.jpg" alt="Warm Letters and Coffee" loading="lazy" />
+              <span class="card-badge">Relationship &amp; Romance</span>
+            </div>
+            <div class="card-body">
+              <h3>The Art of Setting Loving Boundaries With Family</h3>
+              <p>Practical, empathetic scripts for protecting your peace while staying close.</p>
+              <div class="card-footer">
+                <span>5 min read</span>
+                <button class="text-link open-article-btn" data-article="relationship">Read More →</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="editorial-card" data-category="entertainment">
+            <div class="card-img-wrap">
+              <img src="assets/images/stories-podcast.jpg" alt="Book & Podcast Club" loading="lazy" />
+              <span class="card-badge">Short Stories</span>
+            </div>
+            <div class="card-body">
+              <h3>"The Last Train From Shimla" — Winter Fiction Special</h3>
+              <p>A nostalgic tale of two strangers, a missed connection, and a handwritten note.</p>
+              <div class="card-footer">
+                <span>8 min read</span>
+                <button class="text-link open-article-btn" data-article="story">Read Story →</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ENTERTAINMENT SPOTLIGHT (DARK LUXURY BAND) -->
+    <section id="entertainment" class="spotlight-dark">
+      <div class="container">
+        <div class="section-header light reveal-up">
+          <div>
+            <span class="section-kicker">Entertainment &amp; Pop Culture</span>
+            <h2>Cinema, OTT &amp; Celebrity Spotlight</h2>
+          </div>
+          <a href="#newsletter" class="link-arrow-light">All Entertainment Stories →</a>
+        </div>
+
+        <div class="spotlight-grid">
+          <div class="spotlight-main reveal-up">
+            <div class="spotlight-img-box">
+              <img src="assets/images/entertainment-feature.jpg" alt="Celebrity Interview Spotlight" loading="lazy" />
+              <button class="play-badge open-article-btn" data-article="cinema" aria-label="Read Interview">
+                <span>▶</span> Watch &amp; Read Interview
+              </button>
+            </div>
+            <div class="spotlight-caption">
+              <span class="pill pill-gold">Exclusive Interview</span>
+              <h3>"I Stopped Chasing Perfection and Found My Real Voice"</h3>
+              <p>An unfiltered conversation on creative freedom, choosing meaningful scripts, and balancing stardom with quiet family Sundays.</p>
+            </div>
+          </div>
+
+          <div class="spotlight-side reveal-up">
+            <article class="side-story-card">
+              <span class="side-cat">OTT Watchlist</span>
+              <h4>7 Must-Watch Women-Led Series Streaming This December</h4>
+              <p>From gripping thrillers to heartwarming family dramas you can binge this weekend.</p>
+            </article>
+            <article class="side-story-card">
+              <span class="side-cat">Music &amp; Arts</span>
+              <h4>Indie Classical Fusion Artists Taking Over Global Stages</h4>
+              <p>How young vocalists are blending thumri and lo-fi beats for a new generation.</p>
+            </article>
+            <article class="side-story-card">
+              <span class="side-cat">Red Carpet</span>
+              <h4>Handloom Couture: Why Vintage Banarasi Stole the Awards Night</h4>
+              <p>A closer look at the heirloom weaves making a statement on the carpet.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SHORT STORIES (कहानी कोना) -->
+    <section id="short-stories" class="stories-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-kicker">कहानी कोना • Literary Corner</span>
+            <h2>Short Stories to Read With Evening Chai</h2>
+          </div>
+          <span class="section-subtitle">Curated Hindi &amp; English contemporary fiction</span>
+        </div>
+
+        <div class="stories-layout">
+          <div class="story-feature-card reveal-up">
+            <div class="story-quote-mark">“</div>
+            <span class="pill pill-pink">Story of the Month</span>
+            <h3>Monsoon Letters on Platform Four</h3>
+            <p class="story-lead">
+              Every July, Ritu left a postcard tucked inside the poetry shelf at the old station bookstall—never expecting someone to finally write back ten years later.
+            </p>
+            <div class="story-meta">
+              <span>By <strong>Kavita Sharma</strong></span>
+              <span>•</span>
+              <span>9 min read</span>
+              <span>•</span>
+              <span>Audio Available</span>
+            </div>
+            <button class="btn btn-primary open-article-btn" data-article="story">Read Full Story</button>
+          </div>
+
+          <div class="story-list-stack reveal-up">
+            <article class="mini-story">
+              <div class="mini-story-num">01</div>
+              <div>
+                <span class="mini-cat">Romance Fiction</span>
+                <h4>The Brass Key in Grandmother's Trunk</h4>
+                <p>Unraveling a 1970s love story hidden inside a forgotten silk potli.</p>
+              </div>
+            </article>
+            <article class="mini-story">
+              <div class="mini-story-num">02</div>
+              <div>
+                <span class="mini-cat">Slice of Life</span>
+                <h4>Sunday Morning at Dadar Flower Market</h4>
+                <p>How three strangers formed an unexpected sisterhood over marigolds.</p>
+              </div>
+            </article>
+            <article class="mini-story">
+              <div class="mini-story-num">03</div>
+              <div>
+                <span class="mini-cat">Inspirational</span>
+                <h4>The Woman Who Painted Blue Doors</h4>
+                <p>Starting over at forty-five in a quiet coastal town.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. HEALTH & FITNESS + BEAUTY DUAL EDITORIAL -->
+    <section id="health-fitness" class="wellness-beauty-section">
+      <div class="container dual-grid">
+        <!-- Health & Fitness Column -->
+        <div class="dual-col reveal-up">
+          <div class="col-header">
+            <span class="section-kicker">Health &amp; Fitness</span>
+            <h2>Mindful Body &amp; Soul</h2>
+          </div>
+          <div class="feature-poster">
+            <img src="assets/images/health-yoga.jpg" alt="Yoga and Morning Wellness" loading="lazy" />
+            <div class="poster-body">
+              <span class="pill pill-pink">Wellness Guide</span>
+              <h3>Holistic Strength: Yoga, Iron-Rich Meals &amp; Deep Sleep</h3>
+              <p>Expert-backed habits to boost stamina, balance hormones, and calm daily stress naturally.</p>
+              <button class="text-link open-article-btn" data-article="yoga">Explore Wellness Guide →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beauty Column -->
+        <div id="beauty" class="dual-col reveal-up">
+          <div class="col-header">
+            <span class="section-kicker">Beauty &amp; Skincare</span>
+            <h2>Clean Rituals &amp; Glow</h2>
+          </div>
+          <div class="beauty-cards-stack">
+            <article class="beauty-item">
+              <span class="beauty-tag">Skincare</span>
+              <h4>Saffron, Rosehip &amp; Niacinamide: Winter Glow Routine</h4>
+              <p>Layering hydrating essences for plumper, softer skin in 3 simple steps.</p>
+            </article>
+            <article class="beauty-item">
+              <span class="beauty-tag">Makeup</span>
+              <h4>Soft Berry Lips &amp; Kajal: The Effortless Festive Look</h4>
+              <p>5-minute desk-to-dinner makeup tricks that never feel heavy.</p>
+            </article>
+            <article class="beauty-item">
+              <span class="beauty-tag">Haircare</span>
+              <h4>Warm Bhringraj &amp; Hibiscus Oil Massage Guide</h4>
+              <p>Revive dull winter strands with grandma-approved botanical infusions.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. RELATIONSHIP & ROMANCE + RECIPES -->
+    <section id="relationships" class="rel-recipe-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-kicker">Relationship &amp; Romance</span>
+            <h2>Heart to Heart &amp; Ask Srijan</h2>
+          </div>
+          <span class="section-subtitle">Honest conversations on love, marriage &amp; self-worth</span>
+        </div>
+
+        <div class="rel-grid reveal-up">
+          <article class="rel-card highlight-blush">
+            <span class="pill pill-pink">Ask Srijan</span>
+            <h3>"How Do We Keep Romance Alive Amid Busy Careers?"</h3>
+            <p>Our relationship counselor shares 5 micro-rituals—from 15-minute phone-free tea dates to weekly appreciation notes.</p>
+            <button class="text-link open-article-btn" data-article="relationship">Read Advice →</button>
+          </article>
+          <article class="rel-card">
+            <span class="side-cat">Modern Bonds</span>
+            <h3>The Joy of Female Friendships After 30</h3>
+            <p>Why your "sahelis" are your greatest anchor through career shifts, motherhood, and reinvention.</p>
+          </article>
+          <article class="rel-card">
+            <span class="side-cat">Love &amp; Marriage</span>
+            <h3>Financial Transparency: The Most Romantic Conversation</h3>
+            <p>How couples can plan dreams, savings, and independence without awkwardness.</p>
+          </article>
+        </div>
+
+        <!-- Recipes Band -->
+        <div id="recipes" class="recipes-banner reveal-up">
+          <div class="recipes-content">
+            <span class="section-kicker">Recipes &amp; Kitchen Tales</span>
+            <h2>Festive Flavors From the Srijan Kitchen</h2>
+            <p>Wholesome regional classics, 20-minute weeknight tiffins, and nostalgic winter mithai crafted for modern kitchens.</p>
+            <div class="recipe-highlights">
+              <div class="recipe-chip">🍮 Saffron Rose Phirni • 25m</div>
+              <div class="recipe-chip">☕ Spiced Tulsi Masala Chai • 10m</div>
+              <div class="recipe-chip">🥗 Roasted Makhana Chaat • 12m</div>
+            </div>
+            <button class="btn btn-primary open-article-btn" data-article="recipe">Explore All Recipes</button>
+          </div>
+          <div class="recipes-visual">
+            <img src="assets/images/recipe-festive.jpg" alt="Festive Saffron Dessert and Chai" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. OTHERS: FASHION, TRAVEL, CAREER & HOROSCOPE -->
+    <section id="others" class="others-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-kicker">Others • Lifestyle &amp; Beyond</span>
+            <h2>Fashion, Travel, Finance &amp; Stars</h2>
+          </div>
+        </div>
+        <div class="others-grid reveal-up">
+          <article class="other-tile">
+            <span class="tile-icon">👗</span>
+            <h3>Fashion &amp; Style</h3>
+            <p>Capsule Wardrobe: 8 Handloom Pieces You Can Style 20 Ways</p>
+          </article>
+          <article class="other-tile">
+            <span class="tile-icon">✈️</span>
+            <h3>Travel Diaries</h3>
+            <p>Solo-Friendly Heritage Homestays in Udaipur &amp; Pondicherry</p>
+          </article>
+          <article class="other-tile">
+            <span class="tile-icon">💼</span>
+            <h3>Career &amp; Finance</h3>
+            <p>Smart SIPs &amp; Emergency Funds: Every Woman's 2027 Money Plan</p>
+          </article>
+          <article class="other-tile">
+            <span class="tile-icon">✨</span>
+            <h3>Horoscope</h3>
+            <p>December Star Forecast: New Beginnings &amp; Creative Clarity</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. PODCASTS INTERACTIVE STUDIO SECTION -->
+    <section id="podcasts" class="podcasts-section">
+      <div class="container podcast-grid reveal-up">
+        <div class="podcast-info">
+          <span class="section-kicker">सृजन Podcasts</span>
+          <h2>Listen to Stories, Wellness &amp; Real Talk</h2>
+          <p>Tune in during your morning walk or evening commute. Intimate voices, inspiring guests, and zero fluff.</p>
+
+          <div class="episode-list" id="episodeList">
+            <button class="episode-btn active" data-title="Ep 42: Reinventing Yourself at Any Age" data-host="Host: Riya Kapoor • 24:15" data-duration="24:15">
+              <span class="ep-num">42</span>
+              <span class="ep-meta">
+                <strong>Reinventing Yourself at Any Age</strong>
+                <small>Srijan Unfiltered • 24 min</small>
+              </span>
+              <span class="ep-play-icon">▶</span>
+            </button>
+            <button class="episode-btn" data-title="Ep 41: Sleep, Cortisol &amp; Calm Mornings" data-host="Host: Dr. Nandini Rao • 18:40" data-duration="18:40">
+              <span class="ep-num">41</span>
+              <span class="ep-meta">
+                <strong>Sleep, Cortisol &amp; Calm Mornings</strong>
+                <small>Mindful Living • 18 min</small>
+              </span>
+              <span class="ep-play-icon">▶</span>
+            </button>
+            <button class="episode-btn" data-title="Ep 40: Behind the Scenes of Indian Cinema" data-host="Host: Meera Deshmukh • 31:10" data-duration="31:10">
+              <span class="ep-num">40</span>
+              <span class="ep-meta">
+                <strong>Behind the Scenes of Indian Cinema</strong>
+                <small>Culture &amp; Arts • 31 min</small>
+              </span>
+              <span class="ep-play-icon">▶</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive Audio Player Card -->
+        <div class="podcast-player-card">
+          <div class="player-top">
+            <img src="assets/images/stories-podcast.jpg" alt="Podcast Studio Cover" class="player-thumb" />
+            <div>
+              <span class="live-pill">NOW PLAYING</span>
+              <h3 id="playerTitle">Ep 42: Reinventing Yourself at Any Age</h3>
+              <p id="playerHost">Host: Riya Kapoor • 24:15</p>
+            </div>
+          </div>
+
+          <!-- Animated Waveform Bars -->
+          <div class="waveform" id="podcastWaveform" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+
+          <div class="player-controls">
+            <button class="play-pause-btn" id="playPauseBtn" aria-label="Play or Pause Podcast">
+              <span id="playPauseIcon">▶</span>
+            </button>
+            <div class="progress-wrap">
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" id="podcastProgressFill"></div>
+              </div>
+              <div class="time-row">
+                <span id="currentTimeLabel">01:12</span>
+                <span id="totalTimeLabel">24:15</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. MAGAZINE & E-BOOKS 3D SHOWCASE -->
+    <section id="magazine-ebooks" class="magazine-section">
+      <div class="container magazine-grid reveal-up">
+        <div class="magazine-cover-3d" id="magCover3D">
+          <div class="mag-book">
+            <img src="assets/images/hero-cover.jpg" alt="सृजन December 2026 Print Issue" />
+            <div class="mag-spine-gloss"></div>
+            <div class="mag-cover-header">
+              <span class="mag-logo-mini">सृजन</span>
+              <span class="mag-issue-mini">DEC 2026</span>
+            </div>
+            <div class="mag-cover-footer">
+              <strong>FESTIVE COLLECTOR'S EDITION</strong>
+              <span>140 Pages • Print + Digital</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="magazine-details">
+          <span class="section-kicker">Magazine &amp; E-Books</span>
+          <h2>Take सृजन Everywhere You Go</h2>
+          <p>Enjoy our signature print edition delivered to your doorstep, or read instant digital E-Books on your tablet and phone.</p>
+          <ul class="mag-perks">
+            <li>✦ Full December 2026 Print &amp; Digital Edition</li>
+            <li>✦ Exclusive Recipe &amp; Short Story E-Book Bundle</li>
+            <li>✦ Ad-Free Reading Mode &amp; Offline Downloads</li>
+          </ul>
+          <div class="mag-cta-row">
+            <a href="#newsletter" class="btn btn-primary">Subscribe Print + Digital</a>
+            <button class="btn btn-outline open-article-btn" data-article="ebooks">Browse E-Books</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9B. BOOK CLUB & LIVE READER'S POLL (DYNAMIC INTERACTIVE) -->
+    <section id="book-club" class="book-club-section reveal-up">
+      <div class="container club-grid">
+        <!-- Monthly Book Club Pick -->
+        <div class="club-card">
+          <span class="section-kicker">सृजन Book Club</span>
+          <h2>December Reading Circle Pick</h2>
+          <div class="club-book-row">
+            <img src="assets/images/stories-podcast.jpg" alt="Book Club Selection" class="club-thumb" loading="lazy" />
+            <div>
+              <span class="pill pill-pink">4.9 ★ Reader Rating</span>
+              <h3>Letters from the Old Library</h3>
+              <p>Join 320+ students and faculty discussing this month's anthology on memory, mentorship, and quiet ambition.</p>
+              <a href="#contribute" class="text-link">Join Discussion &amp; Review →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Reader's Poll -->
+        <div class="poll-card" id="readerPoll">
+          <span class="section-kicker">Interactive Poll</span>
+          <h3>What Should Our Next Special Issue Focus On?</h3>
+          <div class="poll-options">
+            <button class="poll-option" data-votes="48">
+              <div class="poll-label-row">
+                <span>AI, Design &amp; Future Careers</span>
+                <strong class="poll-pct">48%</strong>
+              </div>
+              <div class="poll-bar"><span style="width: 48%"></span></div>
+            </button>
+            <button class="poll-option" data-votes="31">
+              <div class="poll-label-row">
+                <span>Classic Hindi &amp; Regional Poetry</span>
+                <strong class="poll-pct">31%</strong>
+              </div>
+              <div class="poll-bar"><span style="width: 31%"></span></div>
+            </button>
+            <button class="poll-option" data-votes="21">
+              <div class="poll-label-row">
+                <span>Campus Entrepreneurship &amp; Startups</span>
+                <strong class="poll-pct">21%</strong>
+              </div>
+              <div class="poll-bar"><span style="width: 21%"></span></div>
+            </button>
+          </div>
+          <p class="poll-note" id="pollNote">Click an option to cast your vote (100 total votes).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9C. UPCOMING LITERARY EVENTS & NOTICE BOARD -->
+    <section id="events-board" class="events-section reveal-up">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Campus &amp; Literary Calendar</span>
+            <h2>Upcoming Events &amp; Submissions</h2>
+          </div>
+          <a href="#contribute" class="text-link">Submit Your Entry →</a>
+        </div>
+        <div class="events-grid" id="dynamicEventsGrid">
+          <article class="event-card">
+            <div class="event-date">
+              <span class="ev-day">18</span>
+              <span class="ev-mon">DEC</span>
+            </div>
+            <div class="event-info">
+              <span class="side-cat">LitFest 2026</span>
+              <h4>Annual Book Fair &amp; Author Talk</h4>
+              <p>Central Auditorium • 11:00 AM onwards</p>
+            </div>
+          </article>
+          <article class="event-card">
+            <div class="event-date">
+              <span class="ev-day">24</span>
+              <span class="ev-mon">DEC</span>
+            </div>
+            <div class="event-info">
+              <span class="side-cat">Open Mic</span>
+              <h4>Kavita &amp; Storytelling Evening</h4>
+              <p>Amphitheatre Courtyard • 4:30 PM</p>
+            </div>
+          </article>
+          <article class="event-card">
+            <div class="event-date">
+              <span class="ev-day">05</span>
+              <span class="ev-mon">JAN</span>
+            </div>
+            <div class="event-info">
+              <span class="side-cat">Call for Papers</span>
+              <h4>Spring Issue Manuscript Deadline</h4>
+              <p>Submit essays, fiction &amp; art online</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9D. VISUAL ESSAYS & LIBRARY GALLERY -->
+    <section id="visual-gallery" class="gallery-section reveal-up">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Visual Essays</span>
+            <h2>Inside the सृजन Reading Room</h2>
+          </div>
+          <span class="section-subtitle">Curated editorial photography &amp; archive moments</span>
+        </div>
+        <div class="gallery-bento">
+          <div class="gallery-item g-tall">
+            <img src="assets/images/hero-cover.jpg" alt="Reading Desk and Hardcover Collection" loading="lazy" />
+            <div class="gallery-caption">Morning Desk &amp; Classics</div>
+          </div>
+          <div class="gallery-item g-wide">
+            <img src="assets/images/entertainment-feature.jpg" alt="Evening Library Lounge" loading="lazy" />
+            <div class="gallery-caption">Cinema &amp; Culture Archive</div>
+          </div>
+          <div class="gallery-item">
+            <img src="assets/images/health-yoga.jpg" alt="Mindful Journaling" loading="lazy" />
+            <div class="gallery-caption">Wellness Journal</div>
+          </div>
+          <div class="gallery-item">
+            <img src="assets/images/recipe-festive.jpg" alt="Festive Chai and Desserts" loading="lazy" />
+            <div class="gallery-caption">Srijan Kitchen</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9E. CALL FOR CONTRIBUTORS (DYNAMIC SUBMISSION READY) -->
+    <section id="contribute" class="contribute-section reveal-up">
+      <div class="container contribute-grid">
+        <div class="contribute-copy">
+          <span class="section-kicker">Dynamic Editorial Portal</span>
+          <h2>Have a Story, Essay or Review to Share?</h2>
+          <p>
+            Students, faculty, and guest writers can submit pitches directly to the **सृजन** editorial board for upcoming print and digital issues.
+          </p>
+          <ul class="mag-perks">
+            <li>✦ Short Stories, Poetry &amp; Campus Essays</li>
+            <li>✦ Book Reviews, Recipes &amp; Wellness Guides</li>
+            <li>✦ Photography &amp; Podcast Guest Pitches</li>
+          </ul>
+        </div>
+        <form class="contribute-form" id="contributeForm">
+          <h3>Submit an Article Pitch</h3>
+          <input type="text" id="contribName" placeholder="Your Name &amp; Department" required />
+          <select id="contribCategory" required>
+            <option value="">Select Category...</option>
+            <option value="Entertainment">Entertainment</option>
+            <option value="Short Stories">Short Stories</option>
+            <option value="Health &amp; Fitness">Health &amp; Fitness</option>
+            <option value="Relationship &amp; Romance">Relationship &amp; Romance</option>
+            <option value="Recipes">Recipes</option>
+            <option value="Beauty">Beauty</option>
+            <option value="Others">Others</option>
+          </select>
+          <input type="text" id="contribTitle" placeholder="Proposed Article / Story Title" required />
+          <textarea id="contribPitch" rows="3" placeholder="Brief summary (2-3 lines)..." required></textarea>
+          <button type="submit" class="btn btn-primary btn-block">Send to Editorial Board</button>
+          <p class="form-feedback" id="contribFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- 10. NEWSLETTER & COMMUNITY -->
+    <section id="newsletter" class="newsletter-section reveal-up">
+      <div class="container newsletter-box">
+        <div class="newsletter-copy">
+          <span class="pill pill-pink">Join 2,50,000+ Readers</span>
+          <h2>Get the Weekly <span class="logo-inline">सृजन</span> Digest</h2>
+          <p>Fresh short stories, weekend recipes, beauty rituals, and inspiring interviews—delivered every Sunday morning.</p>
+        </div>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email address..." required aria-label="Email address" />
+          <button type="submit" class="btn btn-primary">Subscribe Free</button>
+        </form>
+        <p class="form-feedback" id="newsletterFeedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand-logo footer-logo">
+          <span class="logo-saheli">सृजन</span>
+        </a>
+        <p>India's beloved women's lifestyle, literature, wellness, and culture magazine—celebrating voices, stories, and everyday grace.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="#entertainment">Entertainment</a>
+        <a href="#short-stories">Short Stories</a>
+        <a href="#health-fitness">Health &amp; Fitness</a>
+        <a href="#relationships">Relationship &amp; Romance</a>
+      </div>
+      <div class="footer-col">
+        <h4>Lifestyle</h4>
+        <a href="#recipes">Recipes</a>
+        <a href="#beauty">Beauty</a>
+        <a href="#others">Fashion &amp; Travel</a>
+        <a href="#podcasts">Podcasts</a>
+      </div>
+      <div class="footer-col">
+        <h4>Magazine</h4>
+        <a href="#magazine-ebooks">Print Subscription</a>
+        <a href="#magazine-ebooks">Digital E-Books</a>
+        <a href="#newsletter">Newsletter</a>
+        <a href="#top">Back to Top ↑</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 सृजन (Srijan) Magazine. All rights reserved.</span>
+      <span>Crafted with care for readers everywhere.</span>
+    </div>
+  </footer>
+
+  <!-- QUICK-READ ARTICLE MODAL -->
+  <div class="modal-overlay" id="articleModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModalBtn" aria-label="Close article">&times;</button>
+      <span class="pill pill-pink" id="modalCategory">Cover Story</span>
+      <h2 id="modalTitle">Article Title</h2>
+      <p class="modal-meta" id="modalMeta">By सृजन Editorial</p>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- SEARCH OVERLAY MODAL -->
+  <div class="modal-overlay" id="searchModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card search-modal-card">
+      <button class="modal-close" id="closeSearchBtn" aria-label="Close search">&times;</button>
+            <h3>Search सृजन</h3>
+      <input type="search" id="searchInput" class="search-input" placeholder="Search stories, recipes, beauty, podcasts..." />
+      <div class="search-suggestions">
+        <span>Popular:</span>
+        <button class="search-tag" data-jump="#short-stories">Short Stories</button>
+        <button class="search-tag" data-jump="#recipes">Saffron Phirni</button>
+        <button class="search-tag" data-jump="#health-fitness">Morning Yoga</button>
+        <button class="search-tag" data-jump="#podcasts">Podcasts</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
